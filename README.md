@@ -24,6 +24,20 @@
 </p>
 
 ---
+## 📸 Application Screenshots
+
+### Home Page
+![SmartRide Home](image/README/1798004244770.png)
+
+### Passenger Dashboard
+![Passenger Dashboard](image/README/1798004261505.png)
+
+### Rider Dashboard
+![Rider Dashboard](image/README/1798004301677.png)
+
+### Admin Dashboard
+![Admin Dashboard](image/README/1798004318099.png)
+
 
 ## 📌 Overview
 
