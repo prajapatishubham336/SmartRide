@@ -1,0 +1,1432 @@
+
+.dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f7fb;
+  color: #17243a;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  padding: 27px 17px 20px;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-right: 1px solid #e9edf4;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 20;
+}
+
+.sidebarTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 5px 48px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #173b75;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  text-decoration: none;
+}
+
+.brandIcon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #2868c5;
+}
+
+.closeMenu,
+.menuButton,
+.overlay {
+  display: none;
+}
+
+.accountLabel {
+  margin: 0 11px 13px;
+  color: #9aa5b5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.navItem {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #69778d;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.navItem:hover {
+  background: #f4f7fc;
+  color: #2868c5;
+}
+
+.navActive {
+  background: #edf4ff;
+  color: #2464c5;
+}
+
+.navCount {
+  min-width: 21px;
+  height: 21px;
+  margin-left: auto;
+  display: grid;
+  place-items: center;
+  border-radius: 20px;
+  background: #dceaff;
+  color: #2464c5;
+  font-size: 10px;
+}
+
+.sidebarSpacer {
+  flex: 1;
+  min-height: 30px;
+}
+
+.safetyCard {
+  padding: 16px 14px;
+  border: 1px solid #e0ebfb;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f5f9ff, #edf4ff);
+}
+
+.safetyIcon {
+  width: 35px;
+  height: 35px;
+  margin-bottom: 11px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #dceaff;
+  color: #2868c5;
+}
+
+.safetyCard strong {
+  display: block;
+  color: #29466f;
+  font-size: 12px;
+}
+
+.safetyCard p {
+  margin-top: 7px;
+  color: #7a8ba4;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.safetyCard button {
+  margin-top: 12px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  color: #2868c5;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logoutButton {
+  margin-top: 18px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #8a96a8;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.logoutButton:hover {
+  background: #fff2f2;
+  color: #c54c4c;
+}
+
+/* MAIN AREA */
+
+.mainArea {
+  min-width: 0;
+  flex: 1;
+}
+
+.topbar {
+  min-height: 88px;
+  padding: 16px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #e9edf4;
+  background: #fff;
+}
+
+.topbarLeft,
+.topbarActions {
+  display: flex;
+  align-items: center;
+}
+
+.topbarLeft {
+  gap: 14px;
+}
+
+.topbarGreeting {
+  color: #8290a5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.topbar h1 {
+  margin-top: 5px;
+  color: #192b46;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+.topbarActions {
+  gap: 23px;
+}
+
+.notificationButton {
+  width: 39px;
+  height: 39px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e7ebf2;
+  border-radius: 11px;
+  background: #fff;
+  color: #687991;
+  cursor: pointer;
+}
+
+.notificationButton > span {
+  width: 7px;
+  height: 7px;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: 1px solid #fff;
+  border-radius: 50%;
+  background: #ef6464;
+}
+
+.profileMini {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #7e8ba0;
+}
+
+.avatar {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #e7efff;
+  color: #245eb4;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.profileText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profileText strong {
+  color: #283950;
+  font-size: 12px;
+}
+
+.profileText span {
+  color: #96a1b1;
+  font-size: 10px;
+}
+
+.content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 34px 20px;
+}
+
+.sectionNotice {
+  margin-bottom: 20px;
+  padding: 13px 16px;
+  border: 1px solid #d9e8ff;
+  border-radius: 10px;
+  background: #f0f6ff;
+  color: #285b9c;
+}
+
+.sectionNotice span {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.sectionNotice p {
+  margin-top: 5px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* WELCOME BANNER */
+
+.welcomeBanner {
+  min-height: 235px;
+  padding: 31px 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  border-radius: 17px;
+  background: linear-gradient(110deg, #153d7c, #2468bd 68%, #3783d8);
+  color: white;
+}
+
+.welcomeText {
+  max-width: 530px;
+  position: relative;
+  z-index: 2;
+}
+
+.bannerTag {
+  color: #b9d8ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.welcomeText h2 {
+  margin-top: 15px;
+  font-size: clamp(23px, 2.5vw, 33px);
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+.welcomeText p {
+  margin-top: 10px;
+  color: #d6e7ff;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.welcomeText button {
+  margin-top: 21px;
+  padding: 11px 17px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: none;
+  border-radius: 8px;
+  background: #fff;
+  color: #2056a1;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.welcomeText button:hover {
+  transform: translateY(-2px);
+}
+
+.bannerIllustration {
+  width: 300px;
+  height: 205px;
+  flex-shrink: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #dceaff;
+}
+
+.bannerCircleOne,
+.bannerCircleTwo {
+  position: absolute;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 50%;
+}
+
+.bannerCircleOne {
+  width: 190px;
+  height: 190px;
+}
+
+.bannerCircleTwo {
+  width: 145px;
+  height: 145px;
+}
+
+.bannerCar {
+  width: 125px;
+  height: 100px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 25px;
+  background: rgba(255,255,255,0.14);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  transform: rotate(-8deg);
+}
+
+.bannerPin {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 8px;
+  right: 22px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: white;
+  color: #2568bd;
+}
+
+.bannerRoute {
+  position: absolute;
+  bottom: 20px;
+  left: 35px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bannerRoute span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b7d7ff;
+}
+
+/* STATS */
+
+.statsGrid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.statCard {
+  min-height: 105px;
+  padding: 17px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #e9edf4;
+  border-radius: 13px;
+  background: #fff;
+}
+
+.statIcon {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.blueIcon {
+  background: #eaf2ff;
+  color: #2868c5;
+}
+
+.greenIcon {
+  background: #e8f8f1;
+  color: #24966c;
+}
+
+.purpleIcon {
+  background: #f1edff;
+  color: #8064c5;
+}
+
+.statCard > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.statCard span {
+  color: #8290a5;
+  font-size: 11px;
+}
+
+.statCard strong {
+  color: #1d304d;
+  font-size: 20px;
+}
+
+.statCard small {
+  color: #a0aaba;
+  font-size: 10px;
+}
+
+/* BOOKING AREA */
+
+.bookingLayout {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+  align-items: stretch;
+  gap: 18px;
+  scroll-margin-top: 20px;
+}
+
+.bookingCard,
+.mapCard {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #e9edf4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionEyebrow {
+  color: #3977c7;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.sectionHeading h2,
+.recentHeader h2 {
+  margin-top: 7px;
+  color: #1d304d;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+}
+
+.sectionHeading p {
+  margin-top: 6px;
+  color: #8c98aa;
+  font-size: 11px;
+}
+
+.bookingIcon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #2868c5;
+}
+
+.locationFields {
+  margin-top: 22px;
+  padding: 15px;
+  border: 1px solid #e9edf4;
+  border-radius: 11px;
+  background: #fbfcfe;
+}
+
+.locationLine {
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pickupDot,
+.dropDot {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.pickupDot {
+  border: 3px solid #2e83d8;
+  background: white;
+}
+
+.dropDot {
+  border: 3px solid #27a777;
+  background: white;
+}
+
+.locationInput {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.locationInput label {
+  color: #75839a;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.locationInput input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263850;
+  font-size: 12px;
+}
+
+.locationInput input::placeholder {
+  color: #aab3c0;
+}
+
+.locateButton {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: none;
+  border-radius: 8px;
+  background: #edf4ff;
+  color: #2868c5;
+  cursor: pointer;
+}
+
+.fieldSearchIcon {
+  color: #8996a8;
+}
+
+.locationConnector {
+  height: 15px;
+  margin-left: 5px;
+  border-left: 1px dashed #b7c5d9;
+}
+
+.rideOptions {
+  margin-top: 21px;
+}
+
+.optionHeading {
+  margin-bottom: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.optionHeading strong {
+  color: #30415a;
+  font-size: 12px;
+}
+
+.optionHeading span {
+  color: #98a4b4;
+  font-size: 10px;
+}
+
+.rideTypeToggle {
+  width: 100%;
+  margin-bottom: 19px;
+  padding: 4px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+  border-radius: 9px;
+  background: #f0f3f8;
+}
+
+.rideTypeToggle button {
+  min-height: 35px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: #748198;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.rideTypeToggle .typeActive {
+  background: white;
+  color: #2464c5;
+  box-shadow: 0 1px 5px rgba(20,45,80,0.09);
+}
+
+.vehicleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.vehicleCard {
+  min-width: 0;
+  min-height: 119px;
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  position: relative;
+  border: 1px solid #e7ebf2;
+  border-radius: 10px;
+  background: #fff;
+  color: #66809f;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.vehicleCard:hover {
+  border-color: #a9c7f1;
+  background: #f9fbff;
+}
+
+.vehicleSelected {
+  border: 1.5px solid #3678d2;
+  background: #f1f6ff;
+  color: #2868c5;
+  box-shadow: 0 0 0 2px rgba(54,120,210,0.06);
+}
+
+.vehicleName {
+  color: #263950;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.vehicleDescription {
+  color: #98a3b2;
+  font-size: 9px;
+  text-align: center;
+}
+
+.vehicleCard > strong {
+  margin-top: 3px;
+  color: #2868c5;
+  font-size: 12px;
+}
+
+.vehicleCheck {
+  width: 17px;
+  height: 17px;
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #2868c5;
+  color: white;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.bookingBottom {
+  margin-top: 19px;
+  padding-top: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-top: 1px solid #edf0f5;
+}
+
+.fareDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fareDetails span {
+  color: #8a96a8;
+  font-size: 10px;
+}
+
+.fareDetails strong {
+  color: #1d304d;
+  font-size: 23px;
+}
+
+.fareDetails small {
+  color: #a0aaba;
+  font-size: 9px;
+}
+
+.bookButton {
+  min-height: 44px;
+  padding: 0 17px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(100deg, #205cba, #347fe0);
+  box-shadow: 0 5px 13px rgba(37,101,198,0.18);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.bookButton:hover {
+  transform: translateY(-1px);
+}
+
+.feedbackMessage {
+  margin-top: 14px;
+  padding: 11px 12px;
+  border: 1px solid #d7e7ff;
+  border-radius: 8px;
+  background: #f0f6ff;
+  color: #285b9c;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* MAP PREVIEW */
+
+.mapCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.mapHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mapHeader h3 {
+  color: #263950;
+  font-size: 14px;
+}
+
+.mapHeader p {
+  margin-top: 5px;
+  color: #98a3b2;
+  font-size: 10px;
+}
+
+.mapHeader button {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e6ebf3;
+  border-radius: 9px;
+  background: #fff;
+  color: #2868c5;
+  cursor: pointer;
+}
+
+.mapPreview {
+  min-height: 300px;
+  flex: 1;
+  margin-top: 16px;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #e4ebdf;
+  border-radius: 11px;
+  background:
+    linear-gradient(28deg, transparent 47%, #fff 48%, #fff 51%, transparent 52%),
+    linear-gradient(112deg, transparent 44%, #fff 45%, #fff 48%, transparent 49%),
+    #eaf0e6;
+}
+
+.mapRoadOne,
+.mapRoadTwo,
+.mapRoadThree {
+  position: absolute;
+  background: #fff;
+  border: 1px solid #e4e7df;
+}
+
+.mapRoadOne {
+  width: 150%;
+  height: 17px;
+  top: 47%;
+  left: -20%;
+  transform: rotate(-25deg);
+}
+
+.mapRoadTwo {
+  width: 130%;
+  height: 13px;
+  top: 22%;
+  left: -10%;
+  transform: rotate(48deg);
+}
+
+.mapRoadThree {
+  width: 130%;
+  height: 12px;
+  bottom: 13%;
+  left: 3%;
+  transform: rotate(15deg);
+}
+
+.mapPark {
+  width: 95px;
+  height: 78px;
+  position: absolute;
+  top: 12%;
+  left: 9%;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #cde5c5;
+  color: #65945d;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.mapWater {
+  width: 150px;
+  height: 75px;
+  position: absolute;
+  right: -35px;
+  bottom: 12%;
+  border-radius: 50%;
+  background: #c7e1ed;
+  transform: rotate(-25deg);
+}
+
+.mapRouteLine {
+  width: 43%;
+  height: 3px;
+  position: absolute;
+  top: 49%;
+  left: 30%;
+  z-index: 2;
+  border-top: 3px dashed #347bd0;
+  transform: rotate(-25deg);
+}
+
+.mapPickup,
+.mapDestination {
+  width: 37px;
+  height: 37px;
+  position: absolute;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  border: 3px solid white;
+  border-radius: 50%;
+  box-shadow: 0 2px 9px rgba(30,60,90,0.2);
+}
+
+.mapPickup {
+  top: 57%;
+  left: 24%;
+  background: #2e83d8;
+  color: white;
+}
+
+.mapDestination {
+  top: 32%;
+  right: 22%;
+  background: #27a777;
+  color: white;
+}
+
+.mapLabelOne,
+.mapLabelTwo {
+  position: absolute;
+  z-index: 2;
+  color: #81917e;
+  font-size: 8px;
+  font-weight: 700;
+}
+
+.mapLabelOne {
+  top: 15%;
+  right: 13%;
+}
+
+.mapLabelTwo {
+  bottom: 24%;
+  left: 12%;
+}
+
+.mapAttribution {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  background: rgba(255,255,255,0.85);
+  color: #75836e;
+  font-size: 8px;
+}
+
+.mapFooter {
+  margin-top: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mapFooter > div {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #8794a7;
+  font-size: 10px;
+}
+
+.mapFooter svg {
+  color: #347bd0;
+}
+
+.mapStatus {
+  padding: 5px 8px;
+  border-radius: 20px;
+  background: #edf4ff;
+  color: #2868c5;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* RECENT RIDES */
+
+.recentSection {
+  margin-top: 25px;
+  padding: 22px;
+  border: 1px solid #e9edf4;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.recentHeader {
+  margin-bottom: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.recentHeader h2 {
+  font-size: 19px;
+}
+
+.recentHeader button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  color: #2868c5;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ridesTable {
+  width: 100%;
+}
+
+.tableHeader,
+.rideRow {
+  display: grid;
+  grid-template-columns: minmax(180px, 2fr) 1.2fr 0.8fr 0.7fr 0.9fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.tableHeader {
+  padding: 12px 10px;
+  border-radius: 8px;
+  background: #f7f9fc;
+  color: #98a3b2;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.rideRow {
+  min-height: 72px;
+  padding: 10px;
+  border-bottom: 1px solid #f0f2f6;
+  color: #65748a;
+  font-size: 10px;
+}
+
+.rideRow:last-child {
+  border-bottom: none;
+}
+
+.rideDestination {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rideIcon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  background: #edf4ff;
+  color: #2868c5;
+}
+
+.rideDestination > div:last-child {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.rideDestination strong {
+  overflow: hidden;
+  color: #2b3d56;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rideDestination span {
+  color: #9aa5b5;
+  font-size: 9px;
+}
+
+.rideDate,
+.rideVehicle {
+  color: #7e8ba0;
+}
+
+.rideAmount {
+  color: #293c56;
+  font-size: 11px;
+}
+
+.completedStatus {
+  width: fit-content;
+  padding: 6px 9px;
+  border-radius: 20px;
+  background: #e9f8f1;
+  color: #23865f;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* FOOTER */
+
+.dashboardFooter {
+  margin-top: 23px;
+  padding: 12px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: #9aa5b5;
+  font-size: 10px;
+}
+
+.dashboardFooter > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.dashboardFooter > div span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .sidebar {
+    width: 220px;
+    min-width: 220px;
+  }
+
+  .content {
+    padding: 23px;
+  }
+
+  .topbar {
+    padding: 15px 23px;
+  }
+
+  .bookingLayout {
+    grid-template-columns: minmax(0, 1.3fr) minmax(230px, 0.8fr);
+  }
+
+  .bookingCard,
+  .mapCard {
+    padding: 17px;
+  }
+
+  .vehicleGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tableHeader,
+  .rideRow {
+    grid-template-columns: minmax(150px, 2fr) 1fr 0.7fr 0.6fr 0.8fr;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 260px;
+    min-width: 260px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    transform: translateX(-105%);
+    transition: transform 0.25s ease;
+    box-shadow: 8px 0 25px rgba(20,40,70,0.08);
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+  }
+
+  .closeMenu {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border: none;
+    border-radius: 8px;
+    background: #f2f5fa;
+    color: #52637a;
+    cursor: pointer;
+  }
+
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 19;
+    border: none;
+    background: rgba(15,30,55,0.4);
+  }
+
+  .menuButton {
+    width: 37px;
+    height: 37px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e7ebf2;
+    border-radius: 9px;
+    background: #fff;
+    color: #4d617d;
+    cursor: pointer;
+  }
+
+  .bookingLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .mapPreview {
+    min-height: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  .topbar {
+    min-height: 75px;
+    padding: 12px 15px;
+  }
+
+  .topbar h1 {
+    font-size: 16px;
+  }
+
+  .topbarGreeting {
+    font-size: 8px;
+  }
+
+  .topbarActions {
+    gap: 10px;
+  }
+
+  .profileText,
+  .profileMini > svg {
+    display: none;
+  }
+
+  .content {
+    padding: 17px 14px;
+  }
+
+  .welcomeBanner {
+    min-height: 205px;
+    padding: 23px;
+  }
+
+  .welcomeText {
+    max-width: 100%;
+  }
+
+  .welcomeText h2 {
+    max-width: 280px;
+    font-size: 25px;
+  }
+
+  .welcomeText p {
+    max-width: 270px;
+  }
+
+  .bannerIllustration {
+    width: 125px;
+    position: absolute;
+    right: -33px;
+    bottom: 0;
+    opacity: 0.35;
+  }
+
+  .bannerCircleOne {
+    width: 130px;
+    height: 130px;
+  }
+
+  .bannerCircleTwo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .bannerCar {
+    width: 90px;
+    height: 75px;
+  }
+
+  .bannerCar svg {
+    width: 65px;
+  }
+
+  .bannerPin {
+    right: 5px;
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .statCard {
+    min-height: 82px;
+    padding: 13px;
+  }
+
+  .statCard strong {
+    font-size: 18px;
+  }
+
+  .bookingCard,
+  .mapCard,
+  .recentSection {
+    padding: 16px;
+  }
+
+  .vehicleGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bookingBottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .bookButton {
+    width: 100%;
+  }
+
+  .ridesTable {
+    overflow-x: auto;
+  }
+
+  .tableHeader,
+  .rideRow {
+    min-width: 620px;
+  }
+
+  .dashboardFooter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 360px) {
+  .content {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  .welcomeBanner {
+    padding: 18px;
+  }
+
+  .welcomeText h2 {
+    font-size: 22px;
+  }
+
+  .bookingCard,
+  .mapCard,
+  .recentSection {
+    padding: 13px;
+  }
+
+  .vehicleCard {
+    min-height: 110px;
+  }
+}

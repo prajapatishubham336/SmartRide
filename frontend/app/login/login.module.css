@@ -1,0 +1,531 @@
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  color: #172033;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.leftPanel {
+  min-height: 100vh;
+  padding: 38px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  position: relative;
+  background: linear-gradient(145deg, #102d65 0%, #174ea6 55%, #2876d8 100%);
+  color: white;
+}
+
+.brand,
+.mobileBrand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.logo {
+  width: 43px;
+  height: 43px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: #2162c5;
+}
+
+.heroContent {
+  max-width: 550px;
+  margin: 55px auto;
+  width: 100%;
+}
+
+.eyebrow,
+.welcomeTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.eyebrow {
+  color: #c5dcff;
+}
+
+.liveDot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: #54e3a4;
+  box-shadow: 0 0 12px #54e3a4;
+}
+
+.heroContent h1 {
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.1;
+  letter-spacing: -2.5px;
+  margin-top: 25px;
+  font-weight: 800;
+}
+
+.heroContent h1 span {
+  color: #a8ccff;
+}
+
+.heroDescription {
+  color: #d5e5ff;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 420px;
+  margin-top: 22px;
+}
+
+.vehicleIllustration {
+  min-height: 200px;
+  position: relative;
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+.circleOne {
+  width: 210px;
+  height: 210px;
+}
+
+.circleTwo {
+  width: 160px;
+  height: 160px;
+}
+
+.vehicleCard {
+  z-index: 2;
+  width: min(100%, 390px);
+  padding: 18px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 19px;
+  background: rgba(255,255,255,0.13);
+  backdrop-filter: blur(15px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+}
+
+.vehicleIcon {
+  width: 58px;
+  height: 58px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: #1e5fbe;
+}
+
+.vehicleText {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  flex: 1;
+}
+
+.vehicleText strong {
+  font-size: 15px;
+}
+
+.vehicleText span {
+  font-size: 12px;
+  color: #d5e5ff;
+}
+
+.mapPin {
+  position: absolute;
+  right: 6%;
+  top: 3%;
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  color: #1e5fbe;
+}
+
+.trustRow {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  color: #d8e7ff;
+  font-size: 13px;
+}
+
+.trustRow div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rightPanel {
+  min-height: 100vh;
+  padding: 35px 7%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 430px;
+}
+
+.mobileBrand {
+  display: none;
+}
+
+.welcome {
+  margin-bottom: 28px;
+}
+
+.welcomeTag {
+  color: #2464c5;
+  font-size: 10px;
+}
+
+.welcome h2 {
+  font-size: 31px;
+  letter-spacing: -1px;
+  margin-top: 12px;
+  color: #14213b;
+}
+
+.welcome p {
+  color: #7c879a;
+  font-size: 14px;
+  margin-top: 9px;
+  line-height: 1.6;
+}
+
+.methodTabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 5px;
+  background: #f1f4f9;
+  border-radius: 12px;
+  margin-bottom: 26px;
+}
+
+.methodTabs button {
+  border: none;
+  background: transparent;
+  padding: 12px 8px;
+  border-radius: 9px;
+  color: #69758a;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: 0.2s;
+}
+
+.methodTabs button.activeTab {
+  background: #ffffff;
+  color: #225fbd;
+  box-shadow: 0 2px 8px rgba(20,40,80,0.08);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form label,
+.passwordHeading label {
+  color: #26334a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.inputWrapper {
+  height: 52px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 1px solid #dce2ec;
+  border-radius: 10px;
+  padding: 0 14px;
+  transition: 0.2s;
+  background: #ffffff;
+}
+
+.inputWrapper:focus-within {
+  border-color: #3677d6;
+  box-shadow: 0 0 0 3px rgba(54,119,214,0.1);
+}
+
+.inputWrapper input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  outline: none;
+  border: none;
+  color: #172033;
+  background: transparent;
+  font-size: 14px;
+}
+
+.inputWrapper input::placeholder {
+  color: #a0aaba;
+}
+
+.countryCode {
+  font-size: 14px;
+  font-weight: 700;
+  color: #253b5d;
+  border-right: 1px solid #dce2ec;
+  padding-right: 12px;
+}
+
+.inputIcon {
+  color: #8995a8;
+  flex-shrink: 0;
+}
+
+.passwordHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 7px;
+}
+
+.passwordHeading span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #2867c4;
+  cursor: pointer;
+}
+
+.eyeButton {
+  border: none;
+  background: transparent;
+  color: #8290a5;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.primaryButton {
+  height: 52px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #205cba, #347fe0);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 0 7px 18px rgba(37,101,198,0.2);
+  transition: 0.2s;
+}
+
+.primaryButton:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(37,101,198,0.28);
+}
+
+.message {
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 9px;
+  background: #eff6ff;
+  border: 1px solid #d4e5ff;
+  color: #245a9e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 25px 0 20px;
+}
+
+.separator span {
+  height: 1px;
+  background: #e8ecf2;
+  flex: 1;
+}
+
+.separator p {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #98a2b2;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.googleButton {
+  height: 51px;
+  width: 100%;
+  border: 1px solid #dce2ec;
+  background: #ffffff;
+  border-radius: 10px;
+  color: #26334a;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.2s;
+}
+
+.googleButton:hover {
+  background: #f8faff;
+  border-color: #a9c5ed;
+}
+
+.googleG {
+  font-size: 19px;
+  font-weight: 800;
+  color: #4285f4;
+}
+
+.signupText {
+  margin-top: 25px;
+  text-align: center;
+  color: #7c879a;
+  font-size: 13px;
+}
+
+.signupText a {
+  color: #2464c5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signupText a:hover {
+  text-decoration: underline;
+}
+
+.securityNote {
+  margin-top: 35px;
+  padding-top: 19px;
+  border-top: 1px solid #edf0f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #8995a8;
+  font-size: 11px;
+}
+
+.securityNote svg {
+  color: #278b69;
+}
+
+.footer {
+  margin-top: 40px;
+  color: #a0aaba;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .leftPanel {
+    padding: 30px 7%;
+  }
+
+  .heroContent h1 {
+    font-size: 46px;
+  }
+
+  .rightPanel {
+    padding: 30px 6%;
+  }
+}
+
+@media (max-width: 650px) {
+  .page {
+    display: block;
+  }
+
+  .leftPanel {
+    display: none;
+  }
+
+  .rightPanel {
+    min-height: 100vh;
+    padding: 30px 22px;
+    justify-content: center;
+  }
+
+  .loginCard {
+    max-width: 430px;
+  }
+
+  .mobileBrand {
+    display: flex;
+    margin-bottom: 38px;
+    color: #1d3762;
+  }
+
+  .mobileBrand .logo {
+    background: #eaf2ff;
+  }
+
+  .welcome h2 {
+    font-size: 28px;
+  }
+
+  .footer {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 360px) {
+  .rightPanel {
+    padding: 25px 16px;
+  }
+
+  .welcome h2 {
+    font-size: 25px;
+  }
+
+  .methodTabs button {
+    font-size: 12px;
+  }
+}
