@@ -26,20 +26,28 @@
 ---
 ## 📸 Application Screenshots
 
-<p align="center">
-  <img src="image/home.png" alt="SmartRide Home" width="100%" />
-</p>
+### 🏠 Home Page
 
 <p align="center">
-  <img src="image/passenger-dashboard.png" alt="Passenger Dashboard" width="100%" />
+  <img src="./image/README/home.png" alt="SmartRide Home Page" width="100%">
 </p>
 
-<p align="center">
-  <img src="image/rider-dashboard.png" alt="Rider Dashboard" width="100%" />
-</p>
+### 👤 Passenger Dashboard
 
 <p align="center">
-  <img src="image/admin-dashboard.png" alt="Admin Dashboard" width="100%" />
+  <img src="./image/README/passenger-dashboard.png" alt="Passenger Dashboard" width="100%">
+</p>
+
+### 🚗 Rider Dashboard
+
+<p align="center">
+  <img src="./image/README/rider-dashboard.png" alt="Rider Dashboard" width="100%">
+</p>
+
+### 🛡️ Admin Dashboard
+
+<p align="center">
+  <img src="./image/README/admin-dashboard.png" alt="Admin Dashboard" width="100%">
 </p>
 
 
